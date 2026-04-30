@@ -51,15 +51,12 @@ https://monadexplorer.io/address/0xF5fE634114751Ef4E71799f3dD4491223416E5df
 **Contract:**  
 https://monadexplorer.io/address/0xA7E859672013d5D0605dE5002115BE4e5a3340E0
 
----
+## NFT Badge Images
 
-## 🎨 UI Theme
-The interface uses:
-- **Black + Neon Green** color palette  
-- **Glass frame panels**  
-- **Neon glow effects**  
-- **Premium cyberpunk style**  
+**Hidden:**
+![Hidden Badge](https://raw.githubusercontent.com/00impera/Crypto-Bar-VIP-Club/dbfc8d24ae665161318111b21d7c9df103dc5582/hidden.png)
 
----
+**Revealed:**
+![Revealed Badge](https://raw.githubusercontent.com/00impera/Crypto-Bar-VIP-Club/dbfc8d24ae665161318111b21d7c9df103dc5582/revealed.png)
 
 ## 📁 Project Structure
